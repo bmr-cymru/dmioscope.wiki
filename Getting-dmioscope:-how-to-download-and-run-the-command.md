@@ -2,9 +2,8 @@
 
 The `dmioscope` tool has been tested on Red Hat Enterprise Linux 6.8, and 7.2 (and later updates), as well as Fedora 23, and 24, but should work on any current Linux distribution that includes the `dmstats` command (`LVM2-2.02.127` / `device-mapper-1.02.104` or later).
 
-The command uses the `Python` interpreter and is currently compatible with versions `2.6` or later of `Python 2`. Support for `Python 3` runtimes will be added in a later release.
+The command uses the `Python` interpreter and is currently compatible with versions `2.6` or later of `Python 2`, and version `3.2` or later of `Python 3`.
 
-# Downloading `dmioscope`
 To download the script, either clone or download the git repository using the steps given on the [dmioscope home page](https://github.com/bmy-cymru/dmioscope), or perform the following steps to download only the executable file:
 
 ## Downloading the executable script
